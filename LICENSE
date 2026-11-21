@@ -1,19 +1,35 @@
-MIT License
+S/License
+Version 1.0
 
-Copyright (c) 2026 Seif_Alsoub
+Copyright (c) 2026 S/Agency
 
-Permission is hereby to be givin with limitation the rights
-to use, copy, modify, merge, publish,sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the “Software”), to use,
+copy, study, test, and modify the Software, subject to the following conditions:
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. This copyright notice and the name “S/License” shall be retained in all
+   copies or substantial portions of the Software.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+2. Public forks, redistribution, republication, sublicensing, sale, hosted
+   distribution, or other provision of the Software or a modified version to
+   third parties requires prior written permission from S/Agency.
+
+3. Permission to create or publish a fork is granted solely by S/Agency.
+   Any permission may specify additional conditions applicable to that fork.
+
+4. The S/Agency name, trademarks, logos, and branding are not licensed except
+   to preserve required copyright, license, provenance, or attribution notices.
+
+5. Third-party components, dependencies, trademarks, and materials remain
+   subject to their respective licenses and owners’ rights.
+
+THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. IN NO EVENT SHALL
+S/AGENCY OR THE CONTRIBUTORS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM,
+OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+S/License Version 1.0
+End of License
