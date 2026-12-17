@@ -1,7 +1,7 @@
 #!/bin/bash
 set -e
 
-REPO="https://github.com/saifsoub/AgentEmpire"
+REPO="https://github.com/s-os-agency/AgentEmpire"
 BRANCH="claude/linear-mcp-http-setup-RNgLY"
 DIR="/opt/agent-empire"
 

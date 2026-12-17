@@ -8,7 +8,7 @@ Canonical engineering worker: **Codex — `S-PASS-20260911-002`**. Filesystem pa
 
 The historical Meridian engineering work in Linear referred to the same Next.js operator-cockpit source family as **AgentEmpire**. The currently connected canonical repository is:
 
-- Repository: `saifsoub/AgentEmpire`
+- Repository: `s-os-agency/AgentEmpire`
 - Baseline branch: `main`
 - Recovery baseline: `5f8edea6563b03b3a1af43b53d3695f9a028fb89`
 - Runtime: Next.js App Router + React on Node.js

@@ -1,10 +1,10 @@
 # AgentEmpire — Personal Empire OS
 
 [![Stack](https://img.shields.io/badge/part%20of-Operator%20Stack-0f766e)](docs/ECOSYSTEM.md)
-[![Kernel](https://img.shields.io/badge/spine-S--OS-blue)](https://github.com/saifsoub/S-OS)
-[![System](https://img.shields.io/badge/runtime-n8n-0f766e)](https://github.com/saifsoub/n8n)
+[![Kernel](https://img.shields.io/badge/spine-S--OS-blue)](https://github.com/s-os-agency/S-OS)
+[![System](https://img.shields.io/badge/runtime-n8n-0f766e)](https://github.com/s-os-agency/n8n)
 
-Dark-mode **operator cockpit** for running multiple businesses from one surface — opportunities, offers, decisions, content, agents, and weekly briefings. Built for multi-business operator workflows; pairs with [S-OS](https://github.com/saifsoub/S-OS) (control panel) and [n8n](https://github.com/saifsoub/n8n) (automation system).
+Dark-mode **operator cockpit** for running multiple businesses from one surface — opportunities, offers, decisions, content, agents, and weekly briefings. Built for multi-business operator workflows; pairs with [S-OS](https://github.com/s-os-agency/S-OS) (control panel) and [n8n](https://github.com/s-os-agency/n8n) (automation system).
 
 See [docs/ECOSYSTEM.md](docs/ECOSYSTEM.md) for the full stack diagram and [docs/RUNTIME.md](docs/RUNTIME.md) for the recovered Meridian/AgentEmpire system, deployment and verification contract.
 
@@ -121,8 +121,8 @@ Aligns with S-OS `draft` / `dry_run` / `live` + `approval_status` model.
 
 | Repo | Link |
 |------|------|
-| S-OS (kernel) | https://github.com/saifsoub/S-OS |
-| n8n (system) | https://github.com/saifsoub/n8n |
+| S-OS (kernel) | https://github.com/s-os-agency/S-OS |
+| n8n (system) | https://github.com/s-os-agency/n8n |
 
 ---
 

@@ -33,7 +33,7 @@ jobs:
               git -C /opt/agent-empire fetch origin
               git -C /opt/agent-empire reset --hard origin/main
             else
-              git clone https://github.com/saifsoub/AgentEmpire /opt/agent-empire
+              git clone https://github.com/s-os-agency/AgentEmpire /opt/agent-empire
             fi
 
             cd /opt/agent-empire

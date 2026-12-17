@@ -5,7 +5,7 @@
   "private": true,
   "repository": {
     "type": "git",
-    "url": "https://github.com/saifsoub/AgentEmpire.git"
+    "url": "https://github.com/s-os-agency/AgentEmpire.git"
   },
   "engines": {
     "node": ">=22 <23",

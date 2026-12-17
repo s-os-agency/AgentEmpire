@@ -36,7 +36,7 @@ Three public repos form one operating model for **multi-business operations** �
 
 ## Repo roles
 
-### [S-OS](https://github.com/saifsoub/S-OS) — Control plane
+### [S-OS](https://github.com/s-os-agency/S-OS) — Control plane
 
 **When:** You need governed agent execution — not ad-hoc API calls.
 
@@ -47,7 +47,7 @@ Three public repos form one operating model for **multi-business operations** �
 
 **Deploy:** Supabase schema + import kernel workflows into n8n.
 
-### [n8n](https://github.com/saifsoub/n8n) — Automation runtime
+### [n8n](https://github.com/s-os-agency/n8n) — Automation runtime
 
 **When:** Something must run on triggers, schedules, or queues.
 
@@ -60,7 +60,7 @@ Three public repos form one operating model for **multi-business operations** �
 
 **Relationship to S-OS:** n8n is the **engine**; S-OS workflows are the **kernel** imported into that engine. Use the n8n repo for ops/runbooks; use S-OS for gateway contracts and schemas.
 
-### [AgentEmpire](https://github.com/saifsoub/AgentEmpire) — Operator cockpit
+### [AgentEmpire](https://github.com/s-os-agency/AgentEmpire) — Operator cockpit
 
 **When:** You want a human-facing command center, not only webhooks.
 
@@ -107,8 +107,8 @@ Human-only forever: phone calls, **sent** emails, signed contracts.
 
 ## Links
 
-- S-OS: https://github.com/saifsoub/S-OS
-- n8n stack: https://github.com/saifsoub/n8n
-- AgentEmpire: https://github.com/saifsoub/AgentEmpire
+- S-OS: https://github.com/s-os-agency/S-OS
+- n8n stack: https://github.com/s-os-agency/n8n
+- AgentEmpire: https://github.com/s-os-agency/AgentEmpire
 
-Maintainer: [@saifsoub](https://github.com/saifsoub)
+Maintainer: [@s-os-agency](https://github.com/s-os-agency)
