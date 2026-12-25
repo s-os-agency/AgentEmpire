@@ -1,0 +1,22 @@
+name: SSH connection readiness
+on:
+  push:
+    branches: [ssh-readiness-check-20261225]
+    paths: ['.github/workflows/ssh-readiness-check.yml']
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Verify existing authenticated SSH access
+        uses: appleboy/ssh-action@v1.0.3
+        with:
+          host: srv1446443.hstgr.cloud
+          username: ${{ secrets.VPS_USER }}
+          password: ${{ secrets.VPS_PASSWORD }}
+          timeout: 15s
+          command_timeout: 15s
+          script: |
+            printf '%s\n' 'Authorized SSH login succeeded.'
