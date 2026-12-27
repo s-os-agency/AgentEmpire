@@ -370,7 +370,7 @@ export function CityMap() {
                 opacity: isLive && !on ? 0.5 : 1,
                 transition: 'all 0.2s',
               }}>
-                {m === 'demo' ? 'Demo Run' : m === 'dry-run' ? 'Dry Run' : 'Approval-Gated Live'}
+                {m === 'demo' ? 'Demo Run' : m === 'dry-run' ? 'Dry Run' : 'Authorized Live'}
               </button>
             );
           })}
