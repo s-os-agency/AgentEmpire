@@ -61,7 +61,7 @@ Agents are defined in `lib/agents/definitions.ts` with:
 
 - **Capabilities** — tasks, content, opportunities, email drafts, calendar, GitHub issues
 - **Providers** — `native`, `composio`, `mcp`, `webhook`, `manual`
-- **Approval policy** — sensitive actions (`external_send`, `publish`, `payment`, …) require human gate
+- **Approval policy** — sensitive external actions (`external_send`, `publish`, `payment`, …) use existing authorization; ask only for a genuinely new owner decision
 
 Tool routing: `lib/tools/router.ts` + `lib/tools/providers.ts`.
 
