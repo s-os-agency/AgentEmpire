@@ -1,5 +1,9 @@
 # AgentEmpire — Personal Empire OS
 
+
+**[Open visual repository showcase →](showcase/motionsites-2027-01-01/index.html)** · MotionSites-based HTML preview, source and license included.
+
+
 [![Stack](https://img.shields.io/badge/part%20of-Operator%20Stack-0f766e)](docs/ECOSYSTEM.md)
 [![Kernel](https://img.shields.io/badge/spine-S--OS-blue)](https://github.com/s-os-agency/S-OS)
 [![System](https://img.shields.io/badge/runtime-n8n-0f766e)](https://github.com/s-os-agency/n8n)
